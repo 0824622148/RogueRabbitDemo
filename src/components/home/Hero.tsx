@@ -139,9 +139,9 @@ export default function Hero() {
               borderTop: '1px solid #3A3A3C',
             }}
           >
-            <Stat n="2-PIECE" l="SHORT SET" />
-            <Stat n="UNISEX" l="RELAXED FIT" />
-            <Stat n="S–4XL" l="SIZES" />
+            <Stat n="R200" l="EACH" />
+            <Stat n="UNISEX" l="OVERSIZED FIT" />
+            <Stat n="S–3XL" l="SIZES" />
             <Stat n={`R${FREE_SHIPPING_THRESHOLD}+`} l="FREE NATIONWIDE DELIVERY" />
           </div>
         </div>
