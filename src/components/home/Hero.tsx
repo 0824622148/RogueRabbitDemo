@@ -3,9 +3,10 @@ import Arrow from '@/components/brand/Arrow'
 import { FREE_SHIPPING_THRESHOLD } from '@/lib/store-status'
 import HeroCarousel, { type HeroSlide } from './HeroCarousel'
 
-// Campaign photos for the hero frame — the latest releases only: Mother's
-// Worst Nightmare (11 Dec drop) leads, then the Frequency short set, then
-// Signal and Beauty in Contrast.
+// Campaign photos for the hero frame — the latest releases only. The hero copy
+// stays on the Frequency short set; the carousel opens on the Mother's Worst
+// Nightmare tee (11 Dec drop, highlighted only), then Frequency, Signal and
+// Beauty in Contrast.
 const MWN = '/assets/drops/mothers-worst-nightmare'
 const MWN_TEE = '/shop/rr-mothers-worst-nightmare-tee'
 const RT = '/assets/drops/rouge-track'
@@ -13,7 +14,7 @@ const BIC = '/assets/drops/beauty-in-contrast'
 const SIG = '/assets/drops/signal'
 const TRACK_SET = '/shop/rouge-track-set'
 const HERO_SLIDES: HeroSlide[] = [
-  { src: `${MWN}/back.jpg`, alt: "Mother's Worst Nightmare tee back print — tattooed woman with gold hoops, Somebody's favourite person.", caption: "MOTHER'S WORST NIGHTMARE TEE", href: MWN_TEE, pos: 'center 45%' },
+  { src: `${MWN}/back.jpg`, alt: "Mother's Worst Nightmare tee back print — tattooed woman with gold hoops, Somebody's favourite person.", caption: "NEW · MOTHER'S WORST NIGHTMARE TEE · R200", href: MWN_TEE, pos: 'center 45%' },
   { src: `${MWN}/front.jpg`, alt: "Mother's Worst Nightmare brown tee — front, small Rouge Rabbit chest logo", caption: "MOTHER'S WORST NIGHTMARE · FRONT", href: MWN_TEE, pos: 'center 40%' },
   { src: `${RT}/model-front.jpg`, alt: 'Frequency short set worn — yellow half-zip hooded top, MOVE DIFFERENT., with cargo shorts', caption: 'FREQUENCY SHORT SET', href: TRACK_SET, pos: 'center 8%' },
   { src: `${RT}/model-back.jpg`, alt: 'Frequency top back — SAME DESTINATION. DIFFERENT ROUTES.', caption: 'FREQUENCY · BACK', href: TRACK_SET, pos: 'center 8%' },
@@ -54,7 +55,7 @@ export default function Hero() {
         }}
       >
         <span className="rr-mono" style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)' }}>
-          MOTHER'S WORST NIGHTMARE
+          FREQUENCY · MOVE DIFFERENT.
         </span>
         <span className="rr-mono" style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)', color: '#D90017' }}>
           OUT NOW
@@ -72,7 +73,7 @@ export default function Hero() {
         }}
       >
         <span className="rr-mono" style={{ writingMode: 'vertical-rl' }}>SCROLL ↓</span>
-        <span className="rr-mono" style={{ writingMode: 'vertical-rl' }}>RR · NEW DROP</span>
+        <span className="rr-mono" style={{ writingMode: 'vertical-rl' }}>RR · FREQUENCY</span>
       </div>
 
       {/* Background gradient */}
@@ -98,7 +99,7 @@ export default function Hero() {
           letterSpacing: '-.04em',
         }}
       >
-        04
+        03
       </div>
 
       {/* Main grid */}
@@ -106,28 +107,28 @@ export default function Hero() {
         {/* Left copy */}
         <div>
           <div style={{ marginBottom: 24 }}>
-            <span className="rr-mono">NEW DROP · MOTHER'S WORST NIGHTMARE TEE · R200</span>
+            <span className="rr-mono">LATEST RELEASE · THE FREQUENCY SHORT SET</span>
           </div>
           <h1
             className="rr-display rr-hero-title"
             style={{ margin: 0, color: '#E6E6E6', letterSpacing: '-.01em' }}
           >
-            MOTHER&apos;S WORST<br />
-            <span style={{ color: '#D90017' }}>NIGHTMARE.</span>
+            MOVE<br />
+            <span style={{ color: '#D90017' }}>DIFFERENT.</span>
           </h1>
           <p style={{ marginTop: 22, color: '#A6A6A8', maxWidth: 460, fontSize: 14, lineHeight: 1.7 }}>
-            Somebody&apos;s favourite person. The new drop: a brown tee with the Rouge Rabbit chest
-            logo up front and the full-colour Mother&apos;s Worst Nightmare print on the back. R200 each.
-            Plus the Frequency short set on pre-order.
+            Same destination. Different routes. The Frequency short set is a short-sleeve hooded
+            half-zip and matching cargo shorts in yellow, royal blue and red, sold together. Pre-order now: the first run is limited to 50 sets.
+            Plus the latest tees, Signal and Beauty in Contrast.
           </p>
           <div style={{ display: 'flex', gap: 14, marginTop: 28, flexWrap: 'wrap' }}>
-            <Link href={MWN_TEE}>
+            <Link href={TRACK_SET}>
               <button className="rr-btn">
-                SHOP THE TEE · R200 <span className="arr"><Arrow size={14} /></span>
+                PRE-ORDER FREQUENCY <span className="arr"><Arrow size={14} /></span>
               </button>
             </Link>
-            <Link href={TRACK_SET}>
-              <button className="rr-btn rr-btn--ghost">PRE-ORDER FREQUENCY ▸</button>
+            <Link href="/drops">
+              <button className="rr-btn rr-btn--ghost">LATEST TEES ▸</button>
             </Link>
           </div>
           <div
@@ -137,9 +138,9 @@ export default function Hero() {
               borderTop: '1px solid #3A3A3C',
             }}
           >
-            <Stat n="R200" l="EACH" />
-            <Stat n="UNISEX" l="TEE" />
-            <Stat n="S–3XL" l="SIZES" />
+            <Stat n="2-PIECE" l="SHORT SET" />
+            <Stat n="UNISEX" l="RELAXED FIT" />
+            <Stat n="S–4XL" l="SIZES" />
             <Stat n={`R${FREE_SHIPPING_THRESHOLD}+`} l="FREE NATIONWIDE DELIVERY" />
           </div>
         </div>
