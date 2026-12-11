@@ -123,9 +123,9 @@ export default function Hero() {
             Beauty in Contrast tees.
           </p>
           <div style={{ display: 'flex', gap: 14, marginTop: 28, flexWrap: 'wrap' }}>
-            <Link href={TRACK_SET}>
+            <Link href={MWN_TEE}>
               <button className="rr-btn">
-                PRE-ORDER FREQUENCY <span className="arr"><Arrow size={14} /></span>
+                SHOP NOW · R200 <span className="arr"><Arrow size={14} /></span>
               </button>
             </Link>
             <Link href="/drops">
