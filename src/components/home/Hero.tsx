@@ -107,7 +107,7 @@ export default function Hero() {
         {/* Left copy */}
         <div>
           <div style={{ marginBottom: 24 }}>
-            <span className="rr-mono">LATEST RELEASE · THE FREQUENCY SHORT SET</span>
+            <span className="rr-mono">LATEST RELEASE · MOTHER&apos;S WORST NIGHTMARE TEE</span>
           </div>
           <h1
             className="rr-display rr-hero-title"
@@ -117,9 +117,10 @@ export default function Hero() {
             <span style={{ color: '#D90017' }}>DIFFERENT.</span>
           </h1>
           <p style={{ marginTop: 22, color: '#A6A6A8', maxWidth: 460, fontSize: 14, lineHeight: 1.7 }}>
-            Same destination. Different routes. The Frequency short set is a short-sleeve hooded
-            half-zip and matching cargo shorts in yellow, royal blue and red, sold together. Pre-order now: the first run is limited to 50 sets.
-            Plus the latest tees, Signal and Beauty in Contrast.
+            Somebody&apos;s favourite person. Mother&apos;s Worst Nightmare is a brown tee with the Rouge
+            Rabbit chest logo up front and a full-colour print on the back, R200 each. Plus the
+            Frequency short set on pre-order (the first run is limited to 50 sets), and the Signal and
+            Beauty in Contrast tees.
           </p>
           <div style={{ display: 'flex', gap: 14, marginTop: 28, flexWrap: 'wrap' }}>
             <Link href={TRACK_SET}>
