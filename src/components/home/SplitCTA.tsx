@@ -4,13 +4,14 @@ import SubscribeButton from '@/components/brand/SubscribeButton'
 
 const INSTAGRAM_URL = 'https://www.instagram.com/rougerabbit.za'
 
-// Street wall — 6 tiles of the latest drops (Signal, Beauty in Contrast) until
-// customer fits of them come in. pos keeps the print in frame on the square crop.
+// Street wall — 6 tiles of the latest drops (Mother's Worst Nightmare, Signal,
+// Beauty in Contrast) until customer fits of them come in. pos keeps the print
+// in frame on the square crop.
 const STREET_POSTS = [
+  { src: '/assets/drops/mothers-worst-nightmare/art.jpg', alt: "Mother's Worst Nightmare back-print artwork", pos: 'center 30%' },
   { src: '/assets/drops/signal/back.jpg', alt: 'Signal tee back print — diver helmet with a goldfish', pos: 'center 45%' },
   { src: '/assets/drops/beauty-in-contrast/back.jpg', alt: 'Beauty in Contrast tee back print — statue with a red-painted blindfold', pos: 'center 45%' },
-  { src: '/assets/drops/signal/front.jpg', alt: 'Signal black tee and cap — front', pos: 'center 40%' },
-  { src: '/assets/drops/beauty-in-contrast/front.jpg', alt: 'Beauty in Contrast white tee and cap — front', pos: 'center 40%' },
+  { src: '/assets/drops/mothers-worst-nightmare/back.jpg', alt: "Mother's Worst Nightmare tee back print", pos: 'center 45%' },
   { src: '/assets/drops/signal/art.jpg', alt: 'Signal back-print artwork', pos: 'center' },
   { src: '/assets/drops/beauty-in-contrast/art.jpg', alt: 'Beauty in Contrast back-print artwork', pos: 'center' },
 ]

@@ -18,16 +18,17 @@ export const revalidate = 300
 
 export default async function HomePage() {
   // The client wants the home page on the latest releases only, so New Arrivals
-  // is the Frequency short set (collection rouge-track), then Signal and Beauty in Contrast. The rest of the
-  // range stays in /shop.
-  const [sideProducts, track, signal, bic, upcoming] = await Promise.all([
+  // is Mother's Worst Nightmare (11 Dec drop), the Frequency short set (collection rouge-track), then
+  // Signal and Beauty in Contrast. The rest of the range stays in /shop.
+  const [sideProducts, mwn, track, signal, bic, upcoming] = await Promise.all([
     getProductsByCategory('FOOTWEAR', 'SIDE'),
+    getCollection('mothers-worst-nightmare'),
     getCollection('rouge-track'),
     getCollection('signal'),
     getCollection('beauty-in-contrast'),
     getUpcomingDrops(),
   ])
-  const latest = [track, signal, bic].flatMap((d) =>
+  const latest = [mwn, track, signal, bic].flatMap((d) =>
     d ? [...d.products, ...d.children.flatMap((c) => c.products)] : [],
   )
 
