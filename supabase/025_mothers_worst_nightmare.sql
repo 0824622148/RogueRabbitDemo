@@ -2,8 +2,8 @@
 -- Client, 11 Dec: new drop, R200 each, and the new highlight of the site.
 --   · collection mothers-worst-nightmare: live, featured, first in FEATURED /
 --     DROPS (sort_order 0; Frequency moves to 1)
---   · tee R200, brown, unisex S–3XL
---   · stock is a PLACEHOLDER: 25 per size. Correct it in /admin/inventory
+--   · tee R200, brown, unisex S–3XL, 25 per size; sizes, fabric and fit the
+--     same as Signal / Beauty in Contrast (all confirmed by the client 11 Dec)
 -- Images: public/assets/apparel/mothers-worst-nightmare-*.jpg and
 -- public/assets/drops/mothers-worst-nightmare/ (client packshots, 11 Dec).
 -- Re-running RESETS stock to 25. After launch, edit stock from /admin/inventory.
